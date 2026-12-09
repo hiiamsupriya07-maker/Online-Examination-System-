@@ -69,7 +69,8 @@ Communication diagrams offer benefits similar to sequence diagrams, but they wil
 
 # Diagram
 
-<img width="825" height="697" alt="image" src="https://github.com/user-attachments/assets/6ade3afa-94c2-471d-87b6-3d53f78cb2f2" />
+<img width="2535" height="1327" alt="image" src="https://github.com/user-attachments/assets/321cc0dd-6ef7-472f-86b4-cef4494754bf" />
+
 
 
 # PACKAGE DIAGRAM:
@@ -121,7 +122,7 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 # Diagram
 
-<img width="1200" height="896" alt="image" src="https://github.com/user-attachments/assets/5238a6d5-5ece-4c4a-b73b-17a87b09956d" />
+<img width="1263" height="817" alt="image" src="https://github.com/user-attachments/assets/8c95a5e6-8c30-4df6-ba54-8d6126b3d230" />
 
 
 # RESULT
